@@ -56,7 +56,6 @@ fun HomeScreen(viewModel: TransactionViewModel,onAddClick: () -> Unit) {
 
             Spacer(modifier = Modifier.height(28.dp))
 
-            // Total Balance Card with Gradient
             Card(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -105,12 +104,10 @@ fun HomeScreen(viewModel: TransactionViewModel,onAddClick: () -> Unit) {
 
             Spacer(modifier = Modifier.height(24.dp))
 
-            // Income & Expense Row
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(16.dp)
             ) {
-                // Income Card
                 Card(
                     modifier = Modifier
                         .weight(1f)
